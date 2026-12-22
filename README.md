@@ -38,17 +38,27 @@ I am particularly interested in network operations, infrastructure support, and 
 | Troubleshooting & Analysis | Wireshark, Nmap, Nessus, Event Viewer, Cisco CLI |
 | Networking Hardware | Cisco Routers and Switches, Brocade ICX |
 
+
 ## Featured Technical Projects
 
-### [SOC & Network Security Home Lab](https://github.com/abdul-rafay-hassan/soc-home-lab)
+### [Site-to-Site IPsec VPN — Multi-Site Network Infrastructure](https://github.com/abdul-rafay-hassan/site-to-site-ipsec-vpn)
 
-Virtualized infrastructure built using Proxmox VE, pfSense, Windows Server, Splunk, and Wazuh.
+**Technologies:** pfSense, Proxmox VE, IKEv2/IPsec, Wireshark
 
-- Windows security event collection and analysis
-- Splunk search queries and security dashboards
-- RDP brute-force detection mapped to MITRE ATT&CK T1110
-- Site-to-site IPsec VPN implementation and verification
-- Firewall troubleshooting and packet analysis
+- Designed and implemented two isolated network sites connected through an encrypted IPsec tunnel.
+- Configured VPN security associations, network interfaces, and firewall policies.
+- Verified end-to-end connectivity and encrypted ESP traffic through packet analysis.
+- Diagnosed and resolved four network and firewall configuration issues.
+
+### [SOC & Security Monitoring Home Lab](https://github.com/abdul-rafay-hassan/soc-home-lab)
+
+**Technologies:** Splunk, Wazuh, Windows Server, Proxmox VE, pfSense
+
+- Configured Windows security event collection and analysis.
+- Developed Splunk search queries and security dashboards.
+- Validated RDP brute-force detection mapped to MITRE ATT&CK T1110.
+- Practiced log analysis, security monitoring, and detection troubleshooting.
+
 
 ## Current Technical Development
 
